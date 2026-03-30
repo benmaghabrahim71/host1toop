@@ -1,0 +1,89 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WHMCS VPS Hosting - Integrated Billing Solutions | Host1Top</title>
+  <meta name="description" content="High-performance VPS solutions pre-configured for WHMCS. Enterprise Intel Xeon Platinum hardware with NVMe storage.">
+  <link rel="icon" type="image/png" href="assets/images/logohost1top.png">
+  <link rel="stylesheet" href="css/style.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="css/style.css"></noscript>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&family=Outfit:wght@500;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --font-heading: 'Outfit', sans-serif; }
+    h1, h2, h3, .btn-primary { font-family: var(--font-heading); }
+    .btn-toggle.active { box-shadow: 0 10px 20px rgba(77, 148, 255, 0.3); }
+  </style>
+</head>
+<body class="subpage">
+  <a href="#main-content" style="position:absolute;top:-40px;left:0;background:#4d94ff;color:#fff;padding:8px 16px;font-weight:700;text-decoration:none;z-index:9999;border-radius:0 0 8px 0;transition:top .3s" onfocus="this.style.top='0'" onblur="this.style.top='-40px'">Skip to main content</a>
+  <nav>
+    <div class="logo">
+      <a href="/"><img src="assets/images/logo.png" alt="Host1Top"  loading="lazy"></a>
+    </div>
+    <div class="nav-links">
+      <a href="/vps">VPS</a> <a href="/whmcs-vps">WHMCS VPS</a>
+      <a href="/rdp">RDP</a>
+      <a href="/games">GAME</a>
+    </div>
+    <div class="login-btn-container"><a href="https://billing.host1top.com/index.php?rp=/login" class="login-btn">Login</a></div>
+  </nav>
+  
+  <main id="main-content">
+<div class="hero section" style="min-height: 40vh;">
+    <div class="bg-text" style="top: 15%; right: -5%;">WHMCS</div>
+    <div class="container hero-content">
+      <h1 style="font-size: clamp(3rem, 8vw, 4.5rem);">WHMCS <span class="text-primary italic">Cloud</span></h1>
+      <p style="max-width: 800px; margin: 25px auto 0; font-size: 1.1rem; color: var(--text-dim);">Enterprise-grade VPS nodes pre-configured for WHMCS automation and high-scale billing.</p>
+    </div>
+  </div>
+  <section class="section">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 60px;">
+        <h3 style="color: var(--primary); font-weight: 800; font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 15px;">Pick Your Performance</h3>
+        <div style="display: inline-flex; background: rgba(255,255,255,0.05); padding: 5px; border-radius: 50px; border: 1px solid rgba(255,255,255,0.1); margin-bottom: 25px;">
+          <button id="show-budget" class="btn-toggle active" aria-label="Show Budget Line Server Plans" style="padding: 12px 35px; border-radius: 50px; background: var(--primary); color: white; border: none; font-weight: 800; cursor: pointer; transition: 0.3s; font-size: 0.9rem;">Budget Line</button>
+          <button id="show-premium" class="btn-toggle" aria-label="Show Premium Line Server Plans" style="padding: 12px 35px; border-radius: 50px; background: transparent; color: var(--text-muted); border: none; font-weight: 800; cursor: pointer; transition: 0.3s; font-size: 0.9rem;">Premium Line</button>
+        </div>
+        <p id="cpu-description" style="color: var(--text-dim); font-weight: 600; font-size: 1.1rem;">Currently viewing: <span style="color: white; border-bottom: 2px solid var(--primary);">Intel Xeon Platinum 8173M</span> servers</p>
+      </div>
+      <div id="grid-budget" class="plans-grid">
+        <div class="plan-card"><h3>WHMCS-1</h3><div class="plan-price">13.99&euro;<span>/mo</span></div><div style="font-size:0.8rem; color:var(--text-muted); margin-bottom:15px;">+5&euro; Setup Fee</div><ul class="plan-features"><li><strong>8 GB</strong> ECC RAM</li><li><strong>4 Cores</strong> Intel Platinum</li><li><strong>80 GB</strong> NVMe SSD</li></ul><a href="https://discord.gg/cUD6rzudSm" class="btn-primary" style="display: block; text-align: center;">Order Now</a></div>
+        <div class="plan-card featured"><h3>WHMCS-2</h3><div class="plan-price" style="color: white;">20.99&euro;<span>/mo</span></div><div style="font-size:0.8rem; color:rgba(255,255,255,0.7); margin-bottom:15px;">+5&euro; Setup Fee</div><ul class="plan-features"><li><strong>16 GB</strong> ECC RAM</li><li><strong>6 Cores</strong> Intel Platinum</li><li><strong>120 GB</strong> NVMe SSD</li></ul><a href="https://discord.gg/cUD6rzudSm" class="btn-primary" style="display: block; text-align: center; background: white; color: var(--primary);">Order Now</a></div>
+        <div class="plan-card"><h3>WHMCS-3</h3><div class="plan-price">31.99&euro;<span>/mo</span></div><div style="font-size:0.8rem; color:var(--text-muted); margin-bottom:15px;">+5&euro; Setup Fee</div><ul class="plan-features"><li><strong>24 GB</strong> ECC RAM</li><li><strong>8 Cores</strong> Intel Platinum</li><li><strong>200 GB</strong> NVMe SSD</li></ul><a href="https://discord.gg/cUD6rzudSm" class="btn-primary" style="display: block; text-align: center;">Order Now</a></div>
+      </div>
+      <div id="grid-premium" class="plans-grid" style="display: none;">
+        <div class="plan-card"><h3>WHMCS-1+</h3><div class="plan-price">18.99&euro;<span>/mo</span></div><div style="font-size:0.8rem; color:var(--text-muted); margin-bottom:15px;">+5&euro; Setup Fee</div><ul class="plan-features"><li><strong>8 GB</strong> DDR5 RAM</li><li><strong>4 Cores</strong> Ryzen 9 7950X</li><li><strong>80 GB</strong> Gen4 NVMe</li></ul><a href="https://discord.gg/cUD6rzudSm" class="btn-primary" style="display: block; text-align: center;">Order Now</a></div>
+        <div class="plan-card featured"><h3>WHMCS-2+</h3><div class="plan-price" style="color: white;">28.99&euro;<span>/mo</span></div><div style="font-size:0.8rem; color:rgba(255,255,255,0.7); margin-bottom:15px;">+5&euro; Setup Fee</div><ul class="plan-features"><li><strong>16 GB</strong> DDR5 RAM</li><li><strong>6 Cores</strong> Ryzen 9 7950X</li><li><strong>120 GB</strong> Gen4 NVMe</li></ul><a href="https://discord.gg/cUD6rzudSm" class="btn-primary" style="display: block; text-align: center; background: white; color: var(--primary);">Order Now</a></div>
+        <div class="plan-card"><h3>WHMCS-3+</h3><div class="plan-price">43.99&euro;<span>/mo</span></div><div style="font-size:0.8rem; color:var(--text-muted); margin-bottom:15px;">+5&euro; Setup Fee</div><ul class="plan-features"><li><strong>24 GB</strong> DDR5 RAM</li><li><strong>8 Cores</strong> Ryzen 7950X/3D</li><li><strong>200 GB</strong> Gen4 NVMe</li></ul><a href="https://discord.gg/cUD6rzudSm" class="btn-primary" style="display: block; text-align: center;">Order Now</a></div>
+      </div>
+    </div>
+  </section>
+  <footer style="padding: 60px 0; border-top: 1px solid rgba(255,255,255,0.05);">
+    <div class="container text-center">
+      <p>HOST1TOP SOLUTIONS — POWERED BY GLOBAL CONNECTIVITY</p>
+    </div>
+  </footer>
+  <script>
+    (function() {
+      const b = document.getElementById('show-budget');
+      const p = document.getElementById('show-premium');
+      const gb = document.getElementById('grid-budget');
+      const gp = document.getElementById('grid-premium');
+      const d = document.getElementById('cpu-description');
+      const activeStyle = (el) => {
+        el.style.background = 'var(--primary)'; el.style.color = 'white';
+      };
+      const inactiveStyle = (el) => {
+        el.style.background = 'transparent'; el.style.color = 'var(--text-muted)';
+      };
+      b.onclick = () => { gb.style.display="grid"; gp.style.display="none"; activeStyle(b); inactiveStyle(p); d.innerHTML="Currently viewing: <span style=\"color: white; border-bottom: 2px solid var(--primary);\">Intel Xeon Platinum 8173M</span> servers"; };
+      p.onclick = () => { gb.style.display="none"; gp.style.display="grid"; activeStyle(p); inactiveStyle(b); d.innerHTML="Currently viewing: <span style=\"color: white; border-bottom: 2px solid var(--primary);\">Ryzen 9 7950X/7950X3D</span> servers"; };
+    })();
+  </script>
+</body>
+</html>
+
+

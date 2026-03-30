@@ -1,0 +1,54 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/fr/:path*", "destination": "/:path*" },
+    { "source": "/ar/:path*", "destination": "/:path*" },
+    { "source": "/nl/:path*", "destination": "/:path*" },
+    { "source": "/de/:path*", "destination": "/:path*" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*\\.html|/)",
+      "headers": [
+        { "key": "Cache-Control",                 "value": "public, max-age=0, must-revalidate" },
+        { "key": "X-Content-Type-Options",         "value": "nosniff" },
+        { "key": "X-Frame-Options",                "value": "DENY" },
+        { "key": "X-XSS-Protection",               "value": "1; mode=block" },
+        { "key": "Strict-Transport-Security",       "value": "max-age=63072000; includeSubDomains; preload" },
+        { "key": "Referrer-Policy",                "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy",             "value": "camera=(), microphone=(), geolocation=(), payment=()" },
+        { "key": "Content-Security-Policy",        "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://host1top.com; frame-ancestors 'none';" }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" },
+        { "key": "Vary",          "value": "Accept-Encoding" }
+      ]
+    },
+    {
+      "source": "/css/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" },
+        { "key": "Vary",          "value": "Accept-Encoding" }
+      ]
+    },
+    {
+      "source": "/js/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" },
+        { "key": "Vary",          "value": "Accept-Encoding" }
+      ]
+    },
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        { "key": "Cache-Control",        "value": "no-store" },
+        { "key": "X-Content-Type-Options","value": "nosniff" },
+        { "key": "Vary",                 "value": "Origin, X-H1T-Session" }
+      ]
+    }
+  ]
+}

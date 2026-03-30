@@ -1,0 +1,162 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAMP Hosting - High Slots & Anti-DDoS | Host1Top</title>
+  <link rel="icon" type="image/png" href="assets/images/logohost1top.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="subpage">
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">
+      <a href="/"><img loading="lazy" decoding="async" src="assets/images/logo.png" alt="Host1Top" style="height: 40px;"></a>
+    </div>
+    <div class="nav-links">
+      <a href="/vps">VPS</a> <a href="/whmcs-vps">WHMCS VPS</a>
+      <a href="/rdp">RDP</a>
+      <a href="/games">GAME</a>
+    </div>
+    <a href="https://billing.host1top.com/index.php?rp=/login" class="login-btn"
+      style="text-decoration: none; display: inline-block;">Login</a>
+  </nav>
+
+  <!-- Subpage Header -->
+  <div class="hero section" style="min-height: 40vh;">
+    <div class="container hero-content">
+      <h1 style="font-size: 3.5rem;">SAMP <span class="text-primary">Hosting</span></h1>
+      <p style="max-width: 800px; margin: 20px auto 0;">Professional hosting for San Andreas Multiplayer. Optimized for large clans and massive roleplay communities.</p>
+    </div>
+  </div>
+
+  <!-- Plans Section -->
+  <section class="section">
+    <div class="container">
+      <div class="plans-grid">
+        <!-- SA-MP-1 -->
+        <div class="plan-card">
+          <div class="game-label" style="color: var(--primary); font-weight: 800; font-size: 0.7rem; margin-bottom: 10px;">SA-MP-1 | Germany / Netherlands</div>
+          <img loading="lazy" decoding="async" src="assets/images/icons/irongolem2.webp" alt="Iron" class="plan-icon">
+          <h3>SA-MP-1</h3>
+          <div class="plan-price">2.00&euro;<span>/mo</span></div>
+          <ul class="plan-features">
+            <li><strong>2 GB</strong> RAM</li>
+            <li><strong>100%</strong> CPU</li>
+            <li><strong>250</strong> Slots</li>
+            <li><strong>2 GB</strong> SSD Storage</li>
+            <li><strong>DDoS</strong> Protected</li>
+          </ul>
+          <a href="https://discord.gg/ZrJEEE7n" class="btn-primary" style="display: block; text-align: center;">Order Now</a>
+        </div>
+
+        <!-- SA-MP-2 -->
+        <div class="plan-card featured">
+          <div
+            style="background: var(--primary); color: white; position: absolute; top:0; left:50%; transform:translateX(-50%); padding: 5px 20px; border-radius: 0 0 10px 10px; font-weight: 700; font-size: 0.7rem;">
+            MOST POPULAR</div>
+          <div class="game-label" style="color: white; font-weight: 800; font-size: 0.7rem; margin: 20px 0 10px;">SA-MP-2 | Germany / Netherlands</div>
+          <img loading="lazy" decoding="async" src="assets/images/icons/Goldingot.webp" alt="Gold" class="plan-icon" style="filter: brightness(0) saturate(100%) invert(11%) sepia(87%) saturate(6011%) hue-rotate(358deg) brightness(88%) contrast(117%);">
+          <h3>SA-MP-2</h3>
+          <div class="plan-price" style="color: white;">5.50&euro;<span>/mo</span></div>
+          <ul class="plan-features">
+            <li><strong>4 GB</strong> RAM</li>
+            <li><strong>200%</strong> CPU</li>
+            <li><strong>500</strong> Slots</li>
+            <li><strong>5 GB</strong> SSD Storage</li>
+            <li><strong>Anti-DDoS</strong> Protected</li>
+          </ul>
+          <a href="https://discord.gg/ZrJEEE7n" class="btn-primary" style="display: block; text-align: center; background: white; color: var(--primary);">Order Now</a>
+        </div>
+
+        <!-- SA-MP-3 -->
+        <div class="plan-card">
+          <div class="game-label" style="color: var(--primary); font-weight: 800; font-size: 0.7rem; margin-bottom: 10px;">SA-MP-3 | Germany / Netherlands</div>
+          <img loading="lazy" decoding="async" src="assets/images/icons/Diamondsingle.webp" alt="Diamond" class="plan-icon">
+          <h3>SA-MP-3</h3>
+          <div class="plan-price">10.00&euro;<span>/mo</span></div>
+          <ul class="plan-features">
+            <li><strong>8 GB</strong> RAM</li>
+            <li><strong>300%</strong> CPU</li>
+            <li><strong>1000</strong> Slots</li>
+            <li><strong>10 GB</strong> SSD Storage</li>
+            <li><strong>Premium</strong> Support</li>
+          </ul>
+          <a href="https://discord.gg/ZrJEEE7n" class="btn-primary" style="display: block; text-align: center;">Order Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Panels Section -->
+  <section class="section" style="background: rgba(77, 148, 255, 0.02)">
+    <div class="container">
+      <div class="dc-card" style="flex-direction: column; align-items: center; gap: 40px; padding: 50px; text-align: center;">
+        <h2 style="font-size: 2.2rem;">SAMP <span class="text-primary">Management</span></h2>
+        <p style="max-width: 800px; color: var(--text-dim); line-height: 1.8;">All our SAMP servers include our high-performance panel for file management, console, and settings.</p>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 20px; width: 100%;">
+          <img loading="lazy" decoding="async" src="assets/images/game panel main.png" alt="Panel" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.4); border: 1px solid var(--glass-border);">
+          <img loading="lazy" decoding="async" src="assets/images/game panel console.png" alt="Console" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.4); border: 1px solid var(--glass-border);">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo footer-logo"><img loading="lazy" decoding="async" src="assets/images/logo.png" alt="Host1Top" style="height: 35px;"></div>
+          <p style="margin-top: 20px; color: var(--text-muted); font-size: 0.9rem;">Founded in 2024, providing next-generation digital infrastructure and high-performance hosting services for everyone.</p>
+          <div class="footer-social-icons">
+            <a href="#"><img loading="lazy" decoding="async" src="assets/discord.BzP8fVva.svg" width="24"></a>
+            <a href="#"><img loading="lazy" decoding="async" src="assets/telegram.Cb1lEaKn.svg" width="24"></a>
+            <a href="#"><img loading="lazy" decoding="async" src="assets/email.s9riiMZY.svg" width="24"></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="/vps">VPS Hosting</a></li><li><a href="/whmcs-vps">WHMCS VPS</a></li>
+            <li><a href="/rdp">RDP Hosting</a></li>
+            <li><a href="/games">Game Servers</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Links</h4>
+          <ul>
+            <li><a href="/status">Service Status</a></li>
+            <li><a href="/support">Support Hub</a></li>
+            <li><a href="/antiddos">Antiddos</a></li>
+            <li><a href="/kb">Knowledge Base</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="/tos">Terms of Service</a></li>
+            <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/sla">SLA Agreement</a></li>
+            <li><a href="/compliance">Compliance</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>ÂHOST1TOP SOLUTIONS — POWERED BY GLOBAL CONNECTIVITY</p>
+        <img loading="lazy" decoding="async" src="assets/payment.X6dEF050.png" alt="Payment Methods" height="25">
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="js/main.js"></script>
+</body>
+
+</html>
+

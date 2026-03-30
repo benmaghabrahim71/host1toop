@@ -1,0 +1,178 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FiveM Hosting - TxAdmin & High Performance | Host1Top</title>
+  <meta name="description" content="Host your FiveM community with confidence. High-performance VPS infrastructure with TxAdmin support and ultra-low latency network.">
+  <link rel="icon" type="image/png" href="assets/images/logohost1top.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="subpage">
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">
+      <a href="/"><img loading="lazy" decoding="async" src="assets/images/logo.png" alt="Host1Top" style="height: 40px;"></a>
+    </div>
+    <div class="nav-links">
+      <a href="/vps">VPS</a> <a href="/whmcs-vps">WHMCS VPS</a>
+      <a href="/rdp">RDP</a>
+      <a href="/games">GAME</a>
+    </div>
+    <a href="https://billing.host1top.com/index.php?rp=/login" class="login-btn"
+      style="text-decoration: none; display: inline-block;">Login</a>
+  </nav>
+
+  <!-- Subpage Header -->
+  <div class="hero section" style="min-height: 40vh;">
+    <div class="container hero-content">
+      <h1 style="font-size: 3.5rem;">FiveM <span class="text-primary">Hosting</span></h1>
+      <p style="max-width: 800px; margin: 20px auto 0;">Purpose-built infrastructure for FiveM roleplay communities. Managed via TxAdmin and VirtFusion for maximum control and stability.</p>
+    </div>
+  </div>
+
+  <!-- Plans Section -->
+  <section class="section">
+    <div class="container">
+      <div class="plans-grid">
+        <!-- FiveM-1 -->
+        <div class="plan-card">
+          <div class="game-label" style="color: var(--primary); font-weight: 800; font-size: 0.7rem; margin-bottom: 10px;">SERVER LOCATION â€” AMSTERDAM, NETHERLANDS</div>
+          <img loading="lazy" decoding="async" src="assets/images/icons/irongolem2.webp" alt="Iron" class="plan-icon">
+          <h3>FiveM-1</h3>
+          <div class="plan-price">12.99&euro;<span>/mo</span></div>
+          <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 15px;">(Includes 3&euro; installation fee)</div>
+          <ul class="plan-features">
+            <li><strong>4 GB</strong> RAM</li>
+            <li><strong>2 Cores</strong> Intel Xeon Platinum 8173M</li>
+            <li><strong>50 GB</strong> NVMe SSD</li>
+            <li><strong>Full</strong> TXAdmin Access</li>
+            <li><strong>10Gb/s</strong> Network</li>
+          </ul>
+          <a href="https://discord.gg/ZrJEEE7n" class="btn-primary" style="display: block; text-align: center;">Order Now</a>
+        </div>
+
+        <!-- FiveM-2 -->
+        <div class="plan-card featured">
+          <div
+            style="background: var(--primary); color: white; position: absolute; top:0; left:50%; transform:translateX(-50%); padding: 5px 20px; border-radius: 0 0 10px 10px; font-weight: 700; font-size: 0.7rem;">
+            MOST POPULAR</div>
+          <div class="game-label" style="color: white; font-weight: 800; font-size: 0.7rem; margin: 20px 0 10px;">SERVER LOCATION â€” AMSTERDAM, NETHERLANDS</div>
+          <img loading="lazy" decoding="async" src="assets/images/icons/Goldingot.webp" alt="Gold" class="plan-icon" style="filter: brightness(0) saturate(100%) invert(11%) sepia(87%) saturate(6011%) hue-rotate(358deg) brightness(88%) contrast(117%);">
+          <h3>FiveM-2</h3>
+          <div class="plan-price" style="color: white;">16.99&euro;<span>/mo</span></div>
+          <div style="font-size: 0.8rem; color: rgba(255,255,255,0.7); margin-bottom: 15px;">(Includes 3&euro; installation fee)</div>
+          <ul class="plan-features">
+             <li><strong>8 GB</strong> RAM</li>
+             <li><strong>4 Cores</strong> Intel Xeon Platinum 8173M</li>
+             <li><strong>80 GB</strong> NVMe SSD</li>
+             <li><strong>Full</strong> TXAdmin Access</li>
+             <li><strong>Premium</strong> Firewall</li>
+          </ul>
+          <a href="https://discord.gg/ZrJEEE7n" class="btn-primary" style="display: block; text-align: center; background: white; color: var(--primary);">Order Now</a>
+        </div>
+
+        <!-- FiveM-3 -->
+        <div class="plan-card">
+          <div class="game-label" style="color: var(--primary); font-weight: 800; font-size: 0.7rem; margin-bottom: 10px;">SERVER LOCATION â€” AMSTERDAM, NETHERLANDS</div>
+          <img loading="lazy" decoding="async" src="assets/images/icons/Diamondsingle.webp" alt="Diamond icon" class="plan-icon">
+          <h3>FiveM-3</h3>
+          <div class="plan-price">23.99&euro;<span>/mo</span></div>
+          <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 15px;">(Includes 3&euro; installation fee)</div>
+          <ul class="plan-features">
+             <li><strong>16 GB</strong> RAM</li>
+             <li><strong>6 Cores</strong> Intel Xeon Platinum 8173M</li>
+             <li><strong>120 GB</strong> NVMe SSD</li>
+             <li><strong>Full</strong> TXAdmin Access</li>
+             <li><strong>Enterprise</strong> Support</li>
+          </ul>
+          <a href="https://discord.gg/ZrJEEE7n" class="btn-primary" style="display: block; text-align: center;">Order Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Control Panels Section -->
+  <section class="section" style="background: rgba(77, 148, 255, 0.02)">
+    <div class="container">
+      <div class="dc-grid">
+        <!-- VirtFusion -->
+        <div class="dc-card">
+          <div class="dc-info">
+            <h2 style="font-size: 1.8rem; margin-bottom: 15px;">Powered by <span class="text-primary">VirtFusion</span></h2>
+            <p style="font-size: 0.95rem; color: var(--text-dim); line-height: 1.6;">Our FiveM servers run on fully isolated KVM virtualization managed by VirtFusion. This ensures that your server has its own dedicated resources, providing a stable environment for your player base.</p>
+            <img loading="lazy" decoding="async" src="assets/images/vps panel.png" alt="VirtFusion Panel" style="width: 100%; margin-top: 20px; border-radius: 8px; box-shadow: 0 5px 20px rgba(0,0,0,0.3); border: 1px solid var(--glass-border);">
+          </div>
+        </div>
+
+        <!-- TxAdmin -->
+        <div class="dc-card">
+          <div class="dc-info">
+            <h2 style="font-size: 1.8rem; margin-bottom: 15px;">Managed with <span class="text-primary">TxAdmin</span></h2>
+            <p style="font-size: 0.95rem; color: var(--text-dim); line-height: 1.6;">Full integration with TxAdmin allows you to manage your community easily. Monitor players, restart your server, and handle moderation all from one powerful web interface.</p>
+            <img loading="lazy" decoding="async" src="assets/images/txadmin.png" alt="TxAdmin Panel" style="width: 100%; margin-top: 20px; border-radius: 8px; box-shadow: 0 5px 20px rgba(0,0,0,0.3); border: 1px solid var(--glass-border);">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo footer-logo"><img loading="lazy" decoding="async" src="assets/images/logo.png" alt="Host1Top" style="height: 35px;"></div>
+          <p style="margin-top: 20px; color: var(--text-muted); font-size: 0.9rem;">Founded in 2024, providing
+            next-generation digital infrastructure and high-performance hosting services for everyone.</p>
+          <div class="footer-social-icons">
+            <a href="#"><img loading="lazy" decoding="async" src="assets/discord.BzP8fVva.svg" width="24"></a>
+            <a href="#"><img loading="lazy" decoding="async" src="assets/telegram.Cb1lEaKn.svg" width="24"></a>
+            <a href="#"><img loading="lazy" decoding="async" src="assets/email.s9riiMZY.svg" width="24"></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="/vps">VPS Hosting</a></li><li><a href="/whmcs-vps">WHMCS VPS</a></li>
+            <li><a href="/rdp">RDP Hosting</a></li>
+            <li><a href="/games">Game Servers</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Links</h4>
+          <ul>
+            <li><a href="/status">Service Status</a></li>
+            <li><a href="/support">Support Hub</a></li>
+            <li><a href="/antiddos">Antiddos</a></li>
+            <li><a href="/kb">Knowledge Base</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="/tos">Terms of Service</a></li>
+            <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/sla">SLA Agreement</a></li>
+            <li><a href="/compliance">Compliance</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>ÂHOST1TOP SOLUTIONS — POWERED BY GLOBAL CONNECTIVITY</p>
+        <img loading="lazy" decoding="async" src="assets/payment.X6dEF050.png" alt="Payment Methods" height="25">
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="js/main.js"></script>
+</body>
+
+</html>
+

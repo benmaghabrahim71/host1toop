@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /clientarea/
+
+Sitemap: https://www.host1top.com/sitemap.xml

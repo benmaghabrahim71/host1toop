@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Host1Top DDoS Protection | Premium Network Mitigation for Hosting & Games</title>
+  <meta name="description" content="Protect websites, VPS workloads, APIs, and game servers with Host1Top's low-latency DDoS protection stack and real-time mitigation layers.">
+  <link rel="icon" type="image/png" href="assets/images/logohost1top.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container">
+      <nav class="site-nav" aria-label="Primary">
+        <a class="nav-brand" href="/" aria-label="Host1Top home">
+          <img src="assets/images/logo.png" alt="Host1Top">
+        </a>
+        <div class="nav-links">
+          <a href="/"><span class="nav-link-inner"><svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1V9.5z"/></svg>Home</span></a>
+          <a href="/vps"><span class="nav-link-inner"><svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="6" rx="2"/><rect x="2" y="14" width="20" height="6" rx="2"/><path d="M6 6h.01M6 17h.01"/></svg>VPS</span></a>
+          <a href="/games"><span class="nav-link-inner"><svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 12h4m4 0h4M10 9v6M14 9v6"/></svg>Game Servers</span></a>
+          <a href="/web-hosting"><span class="nav-link-inner"><svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>Web Hosting</span></a>
+        </div>
+        <div class="nav-actions">
+          <a class="btn btn-primary btn-client-area" href="https://billing.host1top.com/clientarea.php" target="_blank" rel="noreferrer"><svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 00-4-4H9a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Client Area</a>
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+            <span class="visually-hidden">Open menu</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+      </nav>
+      <div class="mobile-panel" id="mobile-menu" hidden data-mobile-panel>
+        <a href="/">Home</a>
+        <a href="/vps">VPS Hosting</a>
+        <a href="/games">Game Servers</a>
+        <a href="/web-hosting">Web Hosting</a>
+        <a href="/uptime">Network Uptime</a>
+      </div>
+    </div>
+  </header>
+  <main id="main-content">
+    <section class="section ddos-hero">
+      <div class="container ddos-hero-grid">
+        <div class="ddos-hero-copy" data-reveal>
+          <span class="eyebrow">About PletX Shield</span>
+          <h1>Advanced DDoS protection for <span class="text-gradient">modern hosting platforms</span></h1>
+          <p>PletX Shield is engineered for providers that need always-on mitigation without sacrificing latency. The stack is tuned for web workloads, APIs, and game traffic so your customers stay online when it matters most.</p>
+          <div class="btn-group">
+            <a class="btn btn-primary" href="https://billing.host1top.com/" target="_blank" rel="noreferrer">Order protected hosting</a>
+            <a class="btn btn-secondary" href="/status">View live status</a>
+          </div>
+        </div>
+        <div class="ddos-hero-visual" data-reveal>
+          <div class="glass-card ddos-logo-card">
+            <img src="assets/images/pletx-logo-final.webp" alt="PletX Shield logo" loading="lazy">
+            <p>PletX-powered mitigation integrated into the Host1Top network.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <div class="content-card" data-reveal>
+          <div class="section-head">
+            <span class="eyebrow">DDoS Protection</span>
+            <h2>How does it <span class="text-gradient">work?</span></h2>
+          </div>
+          <p>Our application utilizes a self-developed software built on XDP/eBPF to trace every connection from start to finish, resulting in highly accurate mitigation.</p>
+          <p>This forms a multi-staged filtering system, beginning with routers that filter the rough traffic and then passing it through our self-developed filtering software running on XDP/eBPF. The platform operates on multiple redundant filter systems to improve mitigation effectiveness and reduce overload risk.</p>
+          <p>A key component of our service is our Reverse Proxy, which assists with responding to connections such as Steam Queries, FiveM Queries, and Minecraft Queries.</p>
+        </div>
+        <div class="content-card" data-reveal>
+          <div class="section-head">
+            <span class="eyebrow">Features</span>
+            <h2>Protection capabilities built for <span class="text-gradient">real production traffic</span></h2>
+          </div>
+          <ul class="check-list">
+            <li>Permanent Mitigation</li>
+            <li>Premium Connectivity</li>
+            <li>Automatic Port Learning</li>
+            <li>Symmetric Protection</li>
+            <li>Custom Solutions at no cost</li>
+          </ul>
+          <div class="section-head" style="margin-top: 22px; margin-bottom: 12px;">
+            <span class="eyebrow">Our Game Filters</span>
+          </div>
+          <p>Applications and games often need specific filters to work well and stay secure. These filters usually validate packet content and packet size. Some filters also require deeper checks, such as SYN authentication, to ensure the connection is legitimate and safe.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <span class="eyebrow">Mitigation layers</span>
+          <h2>A clear view of how <span class="text-gradient">attacks are absorbed</span></h2>
+        </div>
+        <div class="ddos-sim-grid" data-reveal>
+          <div class="ddos-sim-stage ddos-sim-stage--attack">
+            <h3>Attack traffic</h3>
+            <p>Botnets, spoofed packets, and abusive queries targeting your public endpoints.</p>
+          </div>
+          <div class="ddos-sim-arrow" aria-hidden="true"></div>
+          <div class="ddos-sim-stage ddos-sim-stage--filter">
+            <h3>PletX edge filter</h3>
+            <p>XDP/eBPF style rulesets strip floods, malformed packets, and obvious abuse before it reaches core routing.</p>
+          </div>
+          <div class="ddos-sim-arrow" aria-hidden="true"></div>
+          <div class="ddos-sim-stage ddos-sim-stage--proxy">
+            <h3>Proxy & routing layer</h3>
+            <p>Cleaned traffic is re-balanced towards the closest healthy edge, keeping latency low for real users.</p>
+          </div>
+          <div class="ddos-sim-arrow" aria-hidden="true"></div>
+          <div class="ddos-sim-stage ddos-sim-stage--servers">
+            <h3>Application servers</h3>
+            <p>Your VPS, web hosting, and game nodes continue to operate while bad traffic is absorbed upstream.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/images/logo.png" alt="Host1Top">
+          <p>Host1Top is focused on performance-first hosting experiences with premium presentation, clear product structure, and infrastructure you can trust.</p>
+          <div class="footer-social">
+            <a href="https://discord.gg/host1top" aria-label="Discord"><img src="assets/discord.BzP8fVva.svg" alt=""></a>
+            <a href="mailto:support@host1top.com" aria-label="Email"><img src="assets/email.s9riiMZY.svg" alt=""></a>
+            <a href="#" aria-label="LinkedIn"><img src="assets/linkedin.f2U8roL1.svg" alt=""></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h3>Services</h3>
+          <a href="/vps">VPS Hosting</a>
+          <a href="/games">Game Servers</a>
+          <a href="/web-hosting">Web Hosting</a>
+          <a href="/antiddos">DDoS Protection</a>
+        </div>
+        <div class="footer-links">
+          <h3>Tools</h3>
+          <a href="/status">Server Status</a>
+          <a href="/uptime">Network Uptime</a>
+        </div>
+        <div class="footer-links">
+          <h3>Company</h3>
+          <a href="/support">Contact</a>
+          <a href="/kb">Knowledgebase</a>
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/tos">Terms of Service</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Host1Top Solutions. Built for speed, clarity, and premium service presentation.</p>
+        <img src="assets/payment.X6dEF050.png" alt="Supported payment methods" loading="lazy" style="height:26px;">
+      </div>
+    </div>
+  </footer>
+  <script defer src="js/main.js"></script>
+</body>
+</html>

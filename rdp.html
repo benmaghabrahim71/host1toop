@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>High-Performance RDP Hosting - Administrator Access | Host1Top</title>
+  <meta name="description" content="Experience high-speed RDP with full administrator access and NVMe storage. Powered by our 10Gb/s network and enterprise-grade hardware.">
+  <link rel="icon" type="image/png" href="assets/images/logohost1top.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">
+      <a href="/"><img decoding="async" src="assets/images/logo.png" alt="Host1Top"></a>
+    </div>
+    <div class="nav-links">
+      <a href="/vps">VPS</a>
+      <a href="/whmcs-vps">WHMCS</a>
+      <a href="/rdp">RDP</a>
+      <a href="/games">GAMES</a>
+      <a href="/support">SUPPORT</a>
+    </div>
+    <div class="login-btn-container">
+      <a href="https://billing.host1top.com/index.php?rp=/login" class="login-btn">Client Portal</a>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <header class="hero section" style="min-height: 50vh;">
+      <div id="bg-canvas"></div>
+      <div class="bg-text">WINDOWS</div>
+      <div class="container hero-content">
+        <div class="hero-text-side reveal-hidden">
+          <div class="glass-pill" style="margin-bottom: 24px;">
+            <span class="pulse-dot"></span>
+            Remote Desktop Excellence
+          </div>
+          <h1>
+            Remote Desktop <br>
+            <span class="text-primary">Hosting</span>
+          </h1>
+          <p>Powerful RDP solutions with full administrator rights and dedicated resources. Perfect for high-intensity tasks and secure remote work.</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <div style="text-align: center; margin-bottom: 60px;" class="reveal-hidden">
+          <p style="color: var(--primary); font-weight: 700; text-transform: uppercase; font-size: 0.9rem; letter-spacing: 0.2em; margin-bottom: 24px;">Choose Your Plan</p>
+          <div style="display: inline-flex; background: var(--card-bg); padding: 6px; border-radius: 50px; border: 1px solid var(--card-border); margin-bottom: 32px;">
+            <button id="show-budget" class="btn-primary" style="padding: 12px 32px; border-radius: 50px; font-size: 0.9rem; cursor: pointer;">Standard Line</button>
+            <button id="show-premium" class="btn-secondary" style="padding: 12px 32px; border-radius: 50px; font-size: 0.9rem; border: none; background: transparent; cursor: pointer;">Performance Line</button>
+          </div>
+          <p id="cpu-description" style="color: var(--text-dim); font-size: 1.1rem; font-weight: 500;">Currently viewing: <span style="color: var(--text-main); border-bottom: 2px solid var(--primary);">Intel Xeon Platinum 8173M</span> servers</p>
+        </div>
+
+        <!-- Budget Grid -->
+        <div id="grid-budget" class="plans-grid">
+          <div class="plan-card reveal-hidden">
+            <h3>RDP-1</h3>
+            <div class="plan-price">€9.99<span>/mo</span></div>
+            <ul class="plan-features">
+              <li><strong>4 GB</strong> RAM</li>
+              <li><strong>2 Core</strong> Intel Platinum</li>
+              <li><strong>50 GB</strong> NVMe</li>
+              <li>Admin Access</li>
+            </ul>
+            <a href="https://discord.gg/cUD6rzudSm" class="btn-primary" style="width: 100%; justify-content: center;">Order Now</a>
+          </div>
+          <div class="plan-card featured reveal-hidden">
+            <h3>RDP-2</h3>
+            <div class="plan-price">€13.99<span>/mo</span></div>
+            <ul class="plan-features">
+              <li><strong>8 GB</strong> RAM</li>
+              <li><strong>4 Core</strong> Intel Platinum</li>
+              <li><strong>80 GB</strong> NVMe</li>
+              <li>Admin Access</li>
+            </ul>
+            <a href="https://discord.gg/cUD6rzudSm" class="btn-primary" style="width: 100%; justify-content: center;">Order Now</a>
+          </div>
+          <div class="plan-card reveal-hidden">
+            <h3>RDP-3</h3>
+            <div class="plan-price">€20.99<span>/mo</span></div>
+            <ul class="plan-features">
+              <li><strong>16 GB</strong> RAM</li>
+              <li><strong>6 Core</strong> Intel Platinum</li>
+              <li><strong>120 GB</strong> NVMe</li>
+              <li>Admin Access</li>
+            </ul>
+            <a href="https://discord.gg/cUD6rzudSm" class="btn-primary" style="width: 100%; justify-content: center;">Order Now</a>
+          </div>
+        </div>
+
+        <!-- Premium Grid -->
+        <div id="grid-premium" class="plans-grid" style="display: none;">
+          <div class="plan-card">
+            <h3>RDP-1+</h3>
+            <div class="plan-price">€14.99<span>/mo</span></div>
+            <ul class="plan-features">
+              <li><strong>4 GB</strong> DDR5 RAM</li>
+              <li><strong>2 Core</strong> Ryzen 9 7950X</li>
+              <li><strong>50 GB</strong> Gen4 NVMe</li>
+              <li>Admin Access</li>
+            </ul>
+            <a href="https://discord.gg/cUD6rzudSm" class="btn-primary" style="width: 100%; justify-content: center;">Order Now</a>
+          </div>
+          <div class="plan-card featured">
+            <h3>RDP-2+</h3>
+            <div class="plan-price">€21.99<span>/mo</span></div>
+            <ul class="plan-features">
+              <li><strong>8 GB</strong> DDR5 RAM</li>
+              <li><strong>4 Core</strong> Ryzen 9 7950X</li>
+              <li><strong>80 GB</strong> Gen4 NVMe</li>
+              <li>Admin Access</li>
+            </ul>
+            <a href="https://discord.gg/cUD6rzudSm" class="btn-primary" style="width: 100%; justify-content: center;">Order Now</a>
+          </div>
+          <div class="plan-card">
+            <h3>RDP-3+</h3>
+            <div class="plan-price">€32.99<span>/mo</span></div>
+            <ul class="plan-features">
+              <li><strong>16 GB</strong> DDR5 RAM</li>
+              <li><strong>6 Core</strong> Ryzen 9 7950X</li>
+              <li><strong>120 GB</strong> Gen4 NVMe</li>
+              <li>Admin Access</li>
+            </ul>
+            <a href="https://discord.gg/cUD6rzudSm" class="btn-primary" style="width: 100%; justify-content: center;">Order Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="section" style="padding-bottom: 60px; background: rgba(0,0,0,0.2);">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 60px; text-align: left;">
+        <div>
+          <img src="assets/images/logo.png" alt="Host1Top" style="height: 32px; margin-bottom: 24px;">
+          <p style="font-size: 0.95rem; line-height: 1.7;">Premium digital infrastructure solutions for modern applications and gaming communities.</p>
+        </div>
+        <div>
+          <h4 style="margin-bottom: 24px;">Services</h4>
+          <ul style="list-style: none;">
+            <li style="margin-bottom: 12px;"><a href="/vps" style="color: var(--text-dim); text-decoration: none;">VPS Hosting</a></li>
+            <li style="margin-bottom: 12px;"><a href="/rdp" style="color: var(--text-dim); text-decoration: none;">RDP Solutions</a></li>
+            <li style="margin-bottom: 12px;"><a href="/games" style="color: var(--text-dim); text-decoration: none;">Game Servers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 style="margin-bottom: 24px;">Company</h4>
+          <ul style="list-style: none;">
+            <li style="margin-bottom: 12px;"><a href="/tos" style="color: var(--text-dim); text-decoration: none;">Terms of Service</a></li>
+            <li style="margin-bottom: 12px;"><a href="/privacy" style="color: var(--text-dim); text-decoration: none;">Privacy Policy</a></li>
+            <li style="margin-bottom: 12px;"><a href="/sla" style="color: var(--text-dim); text-decoration: none;">SLA Agreement</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 style="margin-bottom: 24px;">Support</h4>
+          <ul style="list-style: none;">
+            <li style="margin-bottom: 12px;"><a href="/support" style="color: var(--text-dim); text-decoration: none;">Support Hub</a></li>
+            <li style="margin-bottom: 12px;"><a href="/kb" style="color: var(--text-dim); text-decoration: none;">Knowledge Base</a></li>
+            <li style="margin-bottom: 12px;"><a href="/status" style="color: var(--text-dim); text-decoration: none;">Network Status</a></li>
+          </ul>
+        </div>
+      </div>
+      <div style="margin-top: 80px; padding-top: 40px; border-top: 1px solid var(--card-border); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
+        <p style="font-size: 0.9rem; color: var(--text-muted);">© 2026 Host1Top Solutions. All rights reserved.</p>
+        <img src="assets/payment.X6dEF050.png" alt="Payment Methods" style="height: 24px; opacity: 0.5;">
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Reveal animations
+    const observerOptions = { threshold: 0.1 };
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('reveal-visible');
+        }
+      });
+    }, observerOptions);
+    document.querySelectorAll('.reveal-hidden').forEach(el => observer.observe(el));
+
+    // Toggle logic
+    const btnBudget = document.getElementById('show-budget');
+    const btnPremium = document.getElementById('show-premium');
+    const gridBudget = document.getElementById('grid-budget');
+    const gridPremium = document.getElementById('grid-premium');
+    const cpuDesc = document.getElementById('cpu-description');
+
+    btnBudget.addEventListener('click', () => {
+      gridBudget.style.display = 'grid';
+      gridPremium.style.display = 'none';
+      btnBudget.className = 'btn-primary';
+      btnPremium.className = 'btn-secondary';
+      btnPremium.style.background = 'transparent';
+      cpuDesc.innerHTML = 'Currently viewing: <span style="color: var(--text-main); border-bottom: 2px solid var(--primary);">Intel Xeon Platinum 8173M</span> servers';
+    });
+
+    btnPremium.addEventListener('click', () => {
+      gridBudget.style.display = 'none';
+      gridPremium.style.display = 'grid';
+      btnPremium.className = 'btn-primary';
+      btnBudget.className = 'btn-secondary';
+      btnBudget.style.background = 'transparent';
+      cpuDesc.innerHTML = 'Currently viewing: <span style="color: var(--text-main); border-bottom: 2px solid var(--primary);">Ryzen 9 7950X/7950X3D</span> servers';
+    });
+  </script>
+</body>
+</html>
